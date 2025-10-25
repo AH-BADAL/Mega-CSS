@@ -1,0 +1,131 @@
+
+h1{
+  font-family: monospace;
+  color:skyblue;
+  margin: 10px;
+  font-size: 50px;
+}
+i{
+  color:yellow;
+  background: tomato;
+  padding: 15px;
+  font-size: 31px;
+  border-radius: 10px;
+}
+
+i:hover{
+  background: black;
+}
+a{
+  color: rosybrown;
+}
+a:hover{
+  color:black;
+  font-weight:bold ;
+  font-size: 30px;
+}
+a:focus{
+  color: green;
+  font-size: 15px;
+  background: tomato;
+  padding: 18px;
+  
+
+}
+
+button{
+  padding:5px;
+  font-size:30px;
+  margin: 5px;
+  background: red;
+  border-radius:35px;
+  border: 1px solid black;
+  color: white;
+}
+
+button:hover{
+  background: turquoise;
+  color:blue ;
+}
+input{
+  padding: 8px;
+  border-radius: 10px;
+  border: 2px solid pink;
+  width: 300px;
+  text-align: center;
+  color:tomato;
+  background:skyblue;
+}
+input:hover{
+  background: white;
+}
+h3{
+  font-family: Arial, Helvetica, sans-serif;
+  padding: 5px;
+  display: inline-block;
+  text-decoration: line-through;
+}
+
+h2{
+  font-size: 40px;
+  margin: 25px;
+  font-family: 'Times New Roman', Times, serif;
+  text-decoration:line-through;
+
+}
+ul{
+  list-style-type:circle;
+  list-style-type: square;
+  color:black;
+  background:skyblue;
+  border: 2px solid black;
+  width: 300px;
+  border-radius: 7px;
+
+}
+
+li{
+  padding: 5px;
+  border-bottom:1px solid yellow;
+  
+}
+
+table,td,th{
+  border: 1px solid tomato;
+  padding: 5px 10px ;
+  border-collapse: collapse;
+
+
+ 
+}
+th{
+  background:black;
+  border: 1px solid skyblue;
+  color: wheat;
+  height: 35px;
+  text-align: left;
+
+}
+td{
+  background: skyblue;
+  border: 1px solid green;
+  height: 35px;
+  vertical-align:middle;
+}
+th:hover{
+  background:salmon;
+  color: azure;
+}
+td:hover{
+  background: blue;
+}
+
+.Hello{
+  display: inline-block;
+  display: block;
+  color:tomato;
+}
+
+.Hello,h1{
+  color: tomato;
+}
